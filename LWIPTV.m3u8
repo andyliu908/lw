@@ -1,139 +1,259 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png",CCTV-1综合
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="央视频道",CCTV-1综合
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000152
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png",CCTV-2财经
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视频道",CCTV-2财经
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000477
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png",CCTV-3综艺
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="央视频道",CCTV-3综艺
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000487
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png",CCTV-4中文国际
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="央视频道",CCTV-4中文国际
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000573
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png",CCTV-5体育
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="央视频道",CCTV-5体育
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000481
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png",CCTV-6电影
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="央视频道",CCTV-6电影
 http://10.255.126.3:8006/AHBKLIVE/11111120220816000000000000000005
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png",CCTV-7军事
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="央视频道",CCTV-7国防军事
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000485
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png",CCTV-8电视剧
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="央视频道",CCTV-8电视剧
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000476
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png",CCTV-9记录
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="央视频道",CCTV-9记录
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000478
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png",CCTV-10科教
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="央视频道",CCTV-10科教
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000480
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png",CCTV-11戏曲
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="央视频道",CCTV-11戏曲
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000583
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png",CCTV-12社会与法
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="央视频道",CCTV-12社会与法
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000482
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png",CCTV-13新闻
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="央视频道",CCTV-13新闻
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000602
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png",CCTV-14少儿
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="央视频道",CCTV-14少儿
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000483
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png",CCTV-15音乐
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="央视频道",CCTV-15音乐
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000587
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png",CCTV-16奥林匹克
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png" group-title="央视频道",CCTV-16奥林匹克
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000625
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png" group-title="央视频道",CCTV-16奥林匹克 4K
 http://10.255.126.3:8006/AHBKLIVE/11111120260911000000000000000001
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png",CCTV-17高清
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="央视频道",CCTV-17农业农村
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000580
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png",CCTV-5+体育赛事
-http://10.255.127.35:6060/gitv_live/G_CCTV-5PLUS-CQ/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png",安徽卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000039
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png",浙江卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000265
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png",东方卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000263
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png",北京卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000194
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png",湖南卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000195
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png",深圳卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000197
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png",贵州卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000577
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png",江苏卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000198
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png",广东卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000445
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hebei.png",河北卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000575
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png",黑龙江卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000196
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png",山东卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000470
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png",湖北卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000267
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png",天津卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000266
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png",辽宁卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000472
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jinyingjishi.png",金鹰纪实高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000569
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png",东南卫视高清
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000588
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png",四川卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000643
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/gansu.png",甘肃卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000094
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png",江西卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000608
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png",宁夏卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000082
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png",东南卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000075
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png",重庆卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000083
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/henan.png",河南卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000631
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangxi.png",广西卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000086
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi.png",陕西卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000657
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/lvyou.png",海南卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000088
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jilin.png",吉林卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000091
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xinjiang.png",新疆卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000097
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png",青海卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000096
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimeng.png",内蒙古卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000658
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi_.png",山西卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000099
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png",云南卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000060
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xizang.png",西藏卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000100
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xiamen.png",厦门卫视
-http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000244
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png",兵团卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000462
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/cgtn.png",CGTN
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4K.png" group-title="央视频道",CCTV-4K超高清 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000626
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CGTN.png" group-title="央视频道",CGTN
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000148
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/qt/kaku.png",卡酷动画
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000150
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinyingkatong.png",金鹰卡通
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000151
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jiajiakt.png",嘉佳卡通
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000448
-#EXTINF:-1 ,CETV1
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000463
-#EXTINF:-1 ,CETV2
-http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000251
-#EXTINF:-1 ,CETV4
-http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000252
-#EXTINF:-1 ,山东教育
-http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000248
-#EXTINF:-1 ,马鞍山科教生活
-http://10.255.126.3:8006/AHBKLIVE/11111120211027000000000000000001
-#EXTINF:-1 ,马鞍山新闻综合
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CGTN.png" group-title="央视频道",CGTN
+https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbcd/playlist.m3u8
+#EXTINF:-1 group-title="央视频道",CGTN记录
+https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:-1 group-title="安徽频道",马鞍山新闻综合
 http://10.255.126.3:8006/AHBKLIVE/11111120211018000000000000000015
-#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sansha.png",三沙卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000589
-#EXTINF:-1 ,安徽国际
-http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000015
-#EXTINF:-1 ,安徽经济生活
-http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000005
-#EXTINF:-1 ,安徽影视
-http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000007
-#EXTINF:-1 ,安徽公共
+#EXTINF:-1 group-title="安徽频道",马鞍山科教生活
+http://10.255.126.3:8006/AHBKLIVE/11111120211027000000000000000001
+#EXTINF:-1 group-title="安徽频道",安徽公共
 http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000009
+#EXTINF:-1 group-title="安徽频道",安徽经济生活
+http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000005
+#EXTINF:-1 group-title="安徽频道",安徽影视
+http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000007
+#EXTINF:-1 group-title="安徽频道",安徽农业·科教
+http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000013
+#EXTINF:-1 group-title="安徽频道",安徽综艺·体育
+http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000011
+#EXTINF:-1 group-title="安徽频道",安徽国际
+http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000015
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="卫视频道",安徽卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000039
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="卫视频道",东方卫视
+http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000263
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="卫视频道",东方卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000654
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="卫视频道",江苏卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000198
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="卫视频道",江苏卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000648
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="卫视频道",浙江卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000265
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="卫视频道",浙江卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000650
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视频道",北京卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000194
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视频道",北京卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000633
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视频道",天津卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000266
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视频道",天津卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000667
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hebei.png" group-title="卫视频道",河北卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000575
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi.png" group-title="卫视频道",山西卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000099
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimenggu.png" group-title="卫视频道",内蒙古卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000658
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视频道",辽宁卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000472
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视频道",辽宁卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000664
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jilin.png" group-title="卫视频道",吉林卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000619
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jilin.png" group-title="卫视频道",吉林卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000091
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="卫视频道",黑龙江卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000196
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png" group-title="卫视频道",东南卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000588
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png" group-title="卫视频道",东南卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000075
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xiamen.png" group-title="卫视频道",厦门卫视
+http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000244
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="卫视频道",江西卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000608
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="卫视频道",江西卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000666
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视频道",山东卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000470
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视频道",山东卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000652
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/henan.png" group-title="卫视频道",河南卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000631
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="卫视频道",湖北卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000267
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="卫视频道",湖南卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000195
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="卫视频道",湖南卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000645
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="卫视频道",广东卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000445
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="卫视频道",广东卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000636
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="卫视频道",深圳卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000197
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="卫视频道",深圳卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000638
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangxi.png" group-title="卫视频道",广西卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000086
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hainan.png" group-title="卫视频道",海南卫视
+http://10.255.126.3:8006/AHBKLIVE/12000000000000000000000000000003
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hainan.png" group-title="卫视频道",海南卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000088
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sansha.png" group-title="卫视频道",三沙卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000589
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="卫视频道",重庆卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000083
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="卫视频道",重庆卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000665
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="卫视频道",四川卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000656
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="卫视频道",四川卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000643
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="卫视频道",贵州卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000577
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="卫视频道",贵州卫视 4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000663
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="卫视频道",云南卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000060
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xizang.png" group-title="卫视频道",西藏卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000639
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xizang.png" group-title="卫视频道",西藏卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000100
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shaanxi.png" group-title="卫视频道",陕西卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000657
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/gansu.png" group-title="卫视频道",甘肃卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000603
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/gansu.png" group-title="卫视频道",甘肃卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000094
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png" group-title="卫视频道",青海卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000096
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png" group-title="卫视频道",宁夏卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000640
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png" group-title="卫视频道",宁夏卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000082
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xinjiang.png" group-title="卫视频道",新疆卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000641
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xinjiang.png" group-title="卫视频道",新疆卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000097
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="卫视频道",兵团卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000642
+#EXTINF:-1 tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="卫视频道",兵团卫视
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000462
+#EXTINF:-1 group-title="安徽频道",滁州新闻综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000081
+#EXTINF:-1 group-title="安徽频道",滁州科教
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000085
+#EXTINF:-1 group-title="安徽频道",亳州综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000075
+#EXTINF:-1 group-title="安徽频道",亳州农村
+http://10.255.126.3:8006/AHBKLIVE/11111120210408000000000000000033
+#EXTINF:-1 group-title="安徽频道",蒙城新闻
+http://10.255.126.3:8006/AHBKLIVE/11111120240725000000000000000087
+#EXTINF:-1 group-title="安徽频道",蚌埠新闻
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000077
+#EXTINF:-1 group-title="安徽频道",蚌埠生活
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000079
+#EXTINF:-1 group-title="安徽频道",宿州科教
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000097
+#EXTINF:-1 group-title="安徽频道",宿州新闻综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000099
+#EXTINF:-1 group-title="安徽频道",安庆新闻综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000111
+#EXTINF:-1 group-title="安徽频道",安庆经济生活
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000109
+#EXTINF:-1 group-title="安徽频道",淮南新闻综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000105
+#EXTINF:-1 group-title="安徽频道",淮北新闻综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000119
+#EXTINF:-1 group-title="安徽频道",六安综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000125
+#EXTINF:-1 group-title="安徽频道",六安社会生活
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000123
+#EXTINF:-1 group-title="安徽频道",池州新闻综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000089
+#EXTINF:-1 group-title="安徽频道",黄山新闻综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000117
+#EXTINF:-1 group-title="安徽频道",黄山文旅
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000115
+#EXTINF:-1 group-title="安徽频道",芜湖新闻综合
+http://10.255.126.3:8006/AHBKLIVE/11111120211018000000000000000011
+#EXTINF:-1 group-title="安徽频道",芜湖生活频道
+http://10.255.126.3:8006/AHBKLIVE/11111120211112000000000000000005
+#EXTINF:-1 group-title="安徽频道",无为综合
+http://10.255.126.3:8006/AHBKLIVE/11111120210510000000000000000093
+#EXTINF:-1 group-title="其他频道",CETV-1
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000463
+#EXTINF:-1 group-title="其他频道",CETV-2
+http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000251
+#EXTINF:-1 group-title="其他频道",CETV-4
+http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000252
+#EXTINF:-1 group-title="其他频道",山东教育卫视
+http://10.255.126.3:8006/AHBKLIVE/00005000000000000000000000000248
+#EXTINF:-1 group-title="其他频道",卡酷少儿
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000150
+#EXTINF:-1 group-title="其他频道",金鹰卡通
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000151
+#EXTINF:-1 group-title="其他频道",嘉佳动画
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000448
+#EXTINF:-1 group-title="数字频道",CCTV-兵器科技
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000053
+#EXTINF:-1 group-title="数字频道",CCTV-第一剧场
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000039
+#EXTINF:-1 group-title="数字频道",CCTV-风云剧场
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000041
+#EXTINF:-1 group-title="数字频道",CCTV-风云音乐
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000037
+#EXTINF:-1 group-title="数字频道",CCTV-风云足球
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000051
+#EXTINF:-1 group-title="数字频道",CCTV-高尔夫·网球
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000049
+#EXTINF:-1 group-title="数字频道",CCTV-怀旧剧场
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000043
+#EXTINF:-1 group-title="数字频道",CCTV-女性时尚
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000055
+#EXTINF:-1 group-title="数字频道",CCTV-央视台球
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000047
+#EXTINF:-1 group-title="数字频道",CCTV-央视文化精品
+http://10.255.126.3:8006/AHBKLIVE/11111120210421000000000000000057
+#EXTINF:-1 group-title="数字频道",金鹰纪实
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000569
+#EXTINF:-1 group-title="数字频道",快乐垂钓
+http://10.255.126.3:8006/AHBKLIVE/4d0ec3c7a7cf41458ce3c7e241f7ed7a
+#EXTINF:-1 group-title="数字频道",四海钓鱼
+http://10.255.126.3:8006/AHBKLIVE/11111120251124000000000000000001
+#EXTINF:-1 group-title="数字频道",环球旅游
+http://10.255.126.3:8006/AHBKLIVE/11111120251124000000000000000003
